@@ -1,5 +1,5 @@
 context:
-  version: "0.9.1"
+  version: "0.10.0"
 
 package:
   name: phonors
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/phonors/phonors-${{ version }}.tar.gz
-  sha256: 8ea6e3629cd3ca5cbe6ad4bf393ebe577e8141672aff569abe7a16f92b6869ca
+  sha256: 10dcd261a8076e8bd660cbe3b2809593c2ebcb6e68c85aaf0112231b16ba6136
 
 build:
   number: 0
